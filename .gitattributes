@@ -1,0 +1,4 @@
+# Package files and their pieces are binary. Never convert line endings in them.
+*.tgz binary
+*.gz binary
+*.part-* binary
